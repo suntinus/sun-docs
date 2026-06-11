@@ -1,0 +1,10 @@
+{
+  "projectName": "SUN — Suntinus Orchestration Hub",
+  "description": "Internal orchestration hub for Suntinus holding. MCP server, job automation, memory management.",
+  "language": "pt-BR",
+  "baseUrl": "http://localhost:3002",
+  "docsDir": "docs",
+  "products": ["eventoando", "parcai", "gapradar", "idearadar"],
+  "mcpTools": 10,
+  "tags": ["mcp", "jobs", "memoforge", "orchestration", "holding"]
+}
