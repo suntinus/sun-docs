@@ -1,0 +1,9 @@
+remote_theme: just-the-docs/just-the-docs
+title: SUN — Suntinus Orchestration Hub
+description: Documentação interna do hub de orquestração Suntinus
+baseurl: ""
+url: "https://docs.suntinus.com.br"
+lang: pt-BR
+
+search_enabled: true
+footer_content: "© 2026 Suntinus. MIT License."
