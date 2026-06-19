@@ -6,6 +6,15 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ---
 
+## [1.1.0] — 2026-06-18
+
+### Added
+
+- `docs/adrs/ADR-013-memoforge-v3-append-only.md` — decision: append-only memory (supersede, provenance, typed records); SQLite-binary store rejected, Markdown+git kept canonical.
+- `docs/gaps/GAPS.md` — MemoForge v3 GAPs: MF3-1 (supersede), MF3-2 (provenance + drift-check), MF3-3 (typed records).
+- `docs/patterns/memoforge-v3-frontmatter.md` — frontmatter spec v3 (typed categories, supersede, provenance).
+- `tools/drift_check.py` — MF3-2 drift-check reference (stdlib only).
+
 ## [1.0.0] — 2026-06-11
 
 ### Added
